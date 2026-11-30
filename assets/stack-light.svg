@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="60" viewBox="0 0 1200 60" role="img" aria-label="Tech stack: Swift, SwiftUI, AppKit, Kotlin, Jetpack Compose, Rust, Python, C#, Wine, Bluetooth LE, VESC, Vapor">
+  <style>
+    .marquee {
+      animation: slide 30s linear infinite;
+    }
+    @keyframes slide {
+      from { transform: translateX(0); }
+      to { transform: translateX(-1181.6px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .marquee { animation: none !important; }
+    }
+  </style>
+
+  <defs>
+    <linearGradient id="edgeFade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#000" stop-opacity="0"/>
+      <stop offset="8%" stop-color="#fff" stop-opacity="1"/>
+      <stop offset="92%" stop-color="#fff" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="fadeMask">
+      <rect width="1200" height="60" fill="url(#edgeFade)"/>
+    </mask>
+    <clipPath id="stripClip">
+      <rect x="0.5" y="0.5" width="1199" height="59" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#stripClip)">
+    <rect width="1200" height="60" fill="#f6f8fa"/>
+    <g mask="url(#fadeMask)">
+      <g class="marquee">
+        <g transform="translate(24, 0)">
+          <rect x="0.0" y="27" width="6" height="6" fill="#3b8cff"/>
+      <text x="18.0" y="35" fill="#141414" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="500">Swift</text>
+      <rect x="87.0" y="27" width="6" height="6" fill="#3b8cff"/>
+      <text x="105.0" y="35" fill="#141414" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="500">SwiftUI</text>
+      <rect x="191.2" y="27" width="6" height="6" fill="#3b8cff"/>
+      <text x="209.2" y="35" fill="#141414" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="500">AppKit</text>
+      <rect x="286.8" y="27" width="6" height="6" fill="#3b8cff"/>
+      <text x="304.8" y="35" fill="#141414" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="500">Kotlin</text>
+      <rect x="382.4" y="27" width="6" height="6" fill="#3b8cff"/>
+      <text x="400.4" y="35" fill="#141414" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="500">Jetpack Compose</text>
+      <rect x="555.4" y="27" width="6" height="6" fill="#3b8cff"/>
+      <text x="573.4" y="35" fill="#141414" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="500">Rust</text>
+      <rect x="633.8" y="27" width="6" height="6" fill="#3b8cff"/>
+      <text x="651.8" y="35" fill="#141414" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="500">Python</text>
+      <rect x="729.4" y="27" width="6" height="6" fill="#3b8cff"/>
+      <text x="747.4" y="35" fill="#141414" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="500">C#</text>
+      <rect x="790.6" y="27" width="6" height="6" fill="#3b8cff"/>
+      <text x="808.6" y="35" fill="#141414" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="500">Wine</text>
+      <rect x="869.0" y="27" width="6" height="6" fill="#3b8cff"/>
+      <text x="887.0" y="35" fill="#141414" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="500">Bluetooth LE</text>
+      <rect x="1016.2" y="27" width="6" height="6" fill="#3b8cff"/>
+      <text x="1034.2" y="35" fill="#141414" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="500">VESC</text>
+      <rect x="1094.6" y="27" width="6" height="6" fill="#3b8cff"/>
+      <text x="1112.6" y="35" fill="#141414" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="500">Vapor</text>
+        </g>
+        <g transform="translate(1205.6, 0)">
+          <rect x="0.0" y="27" width="6" height="6" fill="#3b8cff"/>
+      <text x="18.0" y="35" fill="#141414" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="500">Swift</text>
+      <rect x="87.0" y="27" width="6" height="6" fill="#3b8cff"/>
+      <text x="105.0" y="35" fill="#141414" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="500">SwiftUI</text>
+      <rect x="191.2" y="27" width="6" height="6" fill="#3b8cff"/>
+      <text x="209.2" y="35" fill="#141414" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="500">AppKit</text>
+      <rect x="286.8" y="27" width="6" height="6" fill="#3b8cff"/>
+      <text x="304.8" y="35" fill="#141414" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="500">Kotlin</text>
+      <rect x="382.4" y="27" width="6" height="6" fill="#3b8cff"/>
+      <text x="400.4" y="35" fill="#141414" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="500">Jetpack Compose</text>
+      <rect x="555.4" y="27" width="6" height="6" fill="#3b8cff"/>
+      <text x="573.4" y="35" fill="#141414" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="500">Rust</text>
+      <rect x="633.8" y="27" width="6" height="6" fill="#3b8cff"/>
+      <text x="651.8" y="35" fill="#141414" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="500">Python</text>
+      <rect x="729.4" y="27" width="6" height="6" fill="#3b8cff"/>
+      <text x="747.4" y="35" fill="#141414" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="500">C#</text>
+      <rect x="790.6" y="27" width="6" height="6" fill="#3b8cff"/>
+      <text x="808.6" y="35" fill="#141414" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="500">Wine</text>
+      <rect x="869.0" y="27" width="6" height="6" fill="#3b8cff"/>
+      <text x="887.0" y="35" fill="#141414" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="500">Bluetooth LE</text>
+      <rect x="1016.2" y="27" width="6" height="6" fill="#3b8cff"/>
+      <text x="1034.2" y="35" fill="#141414" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="500">VESC</text>
+      <rect x="1094.6" y="27" width="6" height="6" fill="#3b8cff"/>
+      <text x="1112.6" y="35" fill="#141414" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="500">Vapor</text>
+        </g>
+      </g>
+    </g>
+  </g>
+
+  <rect x="0.5" y="0.5" width="1199" height="59" rx="12" fill="none" stroke="#d0d7de" stroke-width="1"/>
+</svg>

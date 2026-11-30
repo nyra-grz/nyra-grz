@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="588" height="220" viewBox="0 0 588 220" role="img" aria-label="Virtual — Windows apps on macOS">
+  <style>
+    
+    .v-bar { transform-origin: 0 0; animation: vFill 5s ease-in-out infinite; }
+    .v-dot { animation: vBlink 2.6s ease-in-out infinite; }
+    @keyframes vFill {
+      0%, 100% { transform: scaleX(0.24); }
+      50% { transform: scaleX(0.84); }
+      75% { transform: scaleX(0.68); }
+    }
+    @keyframes vBlink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+    }
+  </style>
+
+  <defs>
+    <clipPath id="cardClip">
+      <rect x="0.5" y="0.5" width="587" height="219" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="588" height="220" fill="#0b0e14"/>
+
+    <!-- Top tag + external arrow -->
+    <rect x="28" y="28" width="6" height="6" fill="#3b8cff"/>
+    <text x="42" y="35" fill="#7c879c" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.08em">MACOS · WINE</text>
+    <text x="560" y="37" text-anchor="end" fill="#7c879c" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="500">↗</text>
+
+    <!-- Title & description -->
+    <text x="28" y="76" fill="#eef2f8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="700" letter-spacing="-0.02em">Virtual</text>
+    <text x="28" y="108" fill="#8b96aa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="400">Run Windows apps and games on macOS via</text>
+    <text x="28" y="129" fill="#8b96aa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="400">a custom Wine build and native launcher.</text>
+
+    <!-- Stack tags -->
+    <rect x="28.0" y="170" width="58.0" height="24" rx="6" fill="#141b29" stroke="#232e42" stroke-width="1"/><text x="57.0" y="186" text-anchor="middle" fill="#8b96aa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500">Swift</text>
+    <rect x="94.0" y="170" width="65.6" height="24" rx="6" fill="#141b29" stroke="#232e42" stroke-width="1"/><text x="126.8" y="186" text-anchor="middle" fill="#8b96aa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500">AppKit</text>
+    <rect x="167.6" y="170" width="50.4" height="24" rx="6" fill="#141b29" stroke="#232e42" stroke-width="1"/><text x="192.8" y="186" text-anchor="middle" fill="#8b96aa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500">Wine</text>
+
+    <!-- Bespoke animated mini-stage on the right -->
+    <g transform="translate(396, 52)">
+      <rect x="0" y="0" width="164" height="142" rx="10" fill="#111622" stroke="#1e2636" stroke-width="1"/>
+      
+      <!-- macOS window chrome -->
+      <circle cx="16" cy="15" r="3" fill="#2a3448"/>
+      <circle cx="27" cy="15" r="3" fill="#2a3448"/>
+      <circle cx="38" cy="15" r="3" fill="#2a3448"/>
+      <line x1="0" y1="28" x2="164" y2="28" stroke="#1e2636" stroke-width="1"/>
+
+      <!-- App row 1 (running) -->
+      <rect x="14" y="42" width="136" height="32" rx="7" fill="#161d2c" stroke="#1e2636" stroke-width="1"/>
+      <rect x="24" y="51" width="14" height="14" rx="3" fill="rgba(59,140,255,0.14)" stroke="rgba(59,140,255,0.35)" stroke-width="1"/>
+      <rect x="28" y="55" width="6" height="6" fill="#3b8cff"/>
+      <rect x="46" y="52" width="54" height="5" rx="2.5" fill="#eef2f8" opacity="0.82"/>
+      <rect x="46" y="61" width="34" height="4" rx="2" fill="#8b96aa" opacity="0.5"/>
+      <circle class="v-dot" cx="137" cy="58" r="3.5" fill="#3b8cff"/>
+
+      <!-- App row 2 (translation bar, Safari-safe scaleX animation) -->
+      <text x="14" y="96" fill="#7c879c" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="0.06em">WINE · ROSETTA</text>
+      <rect x="14" y="106" width="136" height="7" rx="3.5" fill="#1c2435"/>
+      <g transform="translate(14, 106)">
+        <rect class="v-bar" x="0" y="0" width="136" height="7" rx="3.5" fill="#3b8cff"/>
+      </g>
+      <text x="14" y="128" fill="#8b96aa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">macOS native launcher</text>
+    
+    </g>
+  </g>
+
+  <rect x="0.5" y="0.5" width="587" height="219" rx="14" fill="none" stroke="#1e2636" stroke-width="1"/>
+</svg>

@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="588" height="220" viewBox="0 0 588 220" role="img" aria-label="Glundo — Restaurant loyalty card app">
+  <style>
+    
+    .s4 { animation: stamp4 6s ease-in-out infinite; }
+    .s5 { animation: stamp5 6s ease-in-out infinite; }
+    .s6 { animation: stamp6 6s ease-in-out infinite; }
+    @keyframes stamp4 {
+      0%, 15% { opacity: 0.16; }
+      25%, 88% { opacity: 1; }
+      100% { opacity: 0.16; }
+    }
+    @keyframes stamp5 {
+      0%, 40% { opacity: 0.16; }
+      50%, 88% { opacity: 1; }
+      100% { opacity: 0.16; }
+    }
+    @keyframes stamp6 {
+      0%, 65% { opacity: 0.16; }
+      75%, 88% { opacity: 1; }
+      100% { opacity: 0.16; }
+    }
+    
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+    }
+  </style>
+
+  <defs>
+    <clipPath id="cardClip">
+      <rect x="0.5" y="0.5" width="587" height="219" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="588" height="220" fill="#0b0e14"/>
+
+    <!-- Top tag + external arrow -->
+    <rect x="28" y="28" width="6" height="6" fill="#3b8cff"/>
+    <text x="42" y="35" fill="#7c879c" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.08em">IOS · BACKEND</text>
+    <text x="560" y="37" text-anchor="end" fill="#7c879c" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="500">↗</text>
+
+    <!-- Title & description -->
+    <text x="28" y="76" fill="#eef2f8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="700" letter-spacing="-0.02em">Glundo</text>
+    <text x="28" y="108" fill="#8b96aa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="400">Digital loyalty card and stamp app for</text>
+    <text x="28" y="129" fill="#8b96aa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="400">restaurants and cafés, native on iPhone.</text>
+
+    <!-- Stack tags -->
+    <rect x="28.0" y="170" width="73.2" height="24" rx="6" fill="#141b29" stroke="#232e42" stroke-width="1"/><text x="64.6" y="186" text-anchor="middle" fill="#8b96aa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500">SwiftUI</text>
+    <rect x="109.2" y="170" width="58.0" height="24" rx="6" fill="#141b29" stroke="#232e42" stroke-width="1"/><text x="138.2" y="186" text-anchor="middle" fill="#8b96aa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500">Vapor</text>
+    <rect x="175.2" y="170" width="65.6" height="24" rx="6" fill="#141b29" stroke="#232e42" stroke-width="1"/><text x="208.0" y="186" text-anchor="middle" fill="#8b96aa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500">SQLite</text>
+
+    <!-- Bespoke animated mini-stage on the right -->
+    <g transform="translate(396, 52)">
+      <rect x="0" y="0" width="164" height="142" rx="10" fill="#111622" stroke="#1e2636" stroke-width="1"/>
+      
+      <!-- Minimal stamp card -->
+      <text x="14" y="21" fill="#7c879c" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="0.06em">STAMP CARD</text>
+      <text x="150" y="21" text-anchor="end" fill="#6aa8ff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600">6/6</text>
+      <line x1="0" y1="30" x2="164" y2="30" stroke="#1e2636" stroke-width="1"/>
+
+      <!-- 2x3 stamp slots -->
+      <rect x="20" y="44" width="34" height="34" rx="8" fill="#161d2c" stroke="#1e2636" stroke-width="1"/>
+      <rect x="65" y="44" width="34" height="34" rx="8" fill="#161d2c" stroke="#1e2636" stroke-width="1"/>
+      <rect x="110" y="44" width="34" height="34" rx="8" fill="#161d2c" stroke="#1e2636" stroke-width="1"/>
+      <rect x="20" y="90" width="34" height="34" rx="8" fill="#161d2c" stroke="#1e2636" stroke-width="1"/>
+      <rect x="65" y="90" width="34" height="34" rx="8" fill="#161d2c" stroke="#1e2636" stroke-width="1"/>
+      <rect x="110" y="90" width="34" height="34" rx="8" fill="#161d2c" stroke="#1e2636" stroke-width="1"/>
+
+      <!-- Filled stamps (first 3 always lit, next 3 fill smoothly) -->
+      <rect x="30" y="54" width="14" height="14" rx="3" fill="#3b8cff"/>
+      <rect x="75" y="54" width="14" height="14" rx="3" fill="#3b8cff"/>
+      <rect x="120" y="54" width="14" height="14" rx="3" fill="#3b8cff"/>
+      <rect class="s4" x="30" y="100" width="14" height="14" rx="3" fill="#3b8cff"/>
+      <rect class="s5" x="75" y="100" width="14" height="14" rx="3" fill="#3b8cff"/>
+      <rect class="s6" x="120" y="100" width="14" height="14" rx="3" fill="#3b8cff"/>
+    
+    </g>
+  </g>
+
+  <rect x="0.5" y="0.5" width="587" height="219" rx="14" fill="none" stroke="#1e2636" stroke-width="1"/>
+</svg>

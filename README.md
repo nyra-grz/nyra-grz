@@ -8,39 +8,29 @@
   </a>
 </p>
 
-### Main Projects
+<p align="center">
+  <a href="https://virtual.oezdek.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-virtual-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-virtual-light.svg"><img alt="Virtual — Run Windows apps and games on macOS" src="./assets/card-virtual-dark.svg" width="49%"></picture></a>
+  <a href="https://bettermoodle.oezdek.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-bettermoodle-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-bettermoodle-light.svg"><img alt="Better Moodle — Fast web and Android client for Moodle and WebUntis" src="./assets/card-bettermoodle-dark.svg" width="49%"></picture></a>
+</p>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <strong><a href="https://virtual.oezdek.com">Virtual</a></strong><br>
-      Run Windows apps and games on macOS through a custom Wine build and a native Swift/AppKit launcher.<br><br>
-      <code>Swift</code> <code>AppKit</code> <code>Wine</code> &nbsp;·&nbsp; <a href="https://github.com/virtual-67/Virtual">GitHub</a> · <a href="https://virtual.oezdek.com">Website</a>
-    </td>
-    <td width="50%" valign="top">
-      <strong><a href="https://bettermoodle.oezdek.com">Better Moodle</a></strong><br>
-      Fast web and Android client for HTBLA Kaindorf's Moodle and WebUntis with deadlines, grades, chat, and offline support.<br><br>
-      <code>JavaScript</code> <code>PWA</code> <code>Android</code> &nbsp;·&nbsp; <a href="https://bettermoodle.oezdek.com">Website</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong><a href="https://glundo.oezdek.com">Glundo</a></strong><br>
-      Digital loyalty card and stamp app for restaurants and cafés, built natively for iPhone with its own server.<br><br>
-      <code>SwiftUI</code> <code>Vapor</code> <code>SQLite</code> &nbsp;·&nbsp; <a href="https://glundo.oezdek.com">Website</a>
-    </td>
-    <td width="50%" valign="top">
-      <strong><a href="https://oezdek.com/en/projects/freak-speedometer/">Freak Speedometer</a></strong><br>
-      Native iOS and Android speedometer reading live VESC motor controller telemetry over Bluetooth LE.<br><br>
-      <code>SwiftUI</code> <code>Kotlin</code> <code>BLE</code> &nbsp;·&nbsp; <a href="https://oezdek.com/en/projects/freak-speedometer/">Project</a> · <a href="https://oezdek.com/en/demo/">Live Demo</a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://glundo.oezdek.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-glundo-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-glundo-light.svg"><img alt="Glundo — Digital loyalty card app for restaurants and cafés" src="./assets/card-glundo-dark.svg" width="49%"></picture></a>
+  <a href="https://oezdek.com/en/projects/freak-speedometer/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-freak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-freak-light.svg"><img alt="Freak Speedometer — Live VESC telemetry over Bluetooth LE" src="./assets/card-freak-dark.svg" width="49%"></picture></a>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg">
+    <img alt="Stack: Swift, SwiftUI, AppKit, Kotlin, Jetpack Compose, Rust, Python, C#, Wine, Bluetooth LE, VESC, Vapor" src="./assets/stack-dark.svg" width="100%">
+  </picture>
+</p>
 
 ### More Projects
 
 | Project | What it does | Stack | Links |
 | :--- | :--- | :--- | :--- |
+| **Virtual** | Open-source Wine build and native Swift launcher for macOS | Swift, AppKit, Wine | [GitHub](https://github.com/virtual-67/Virtual) · [Website](https://virtual.oezdek.com) |
 | **Netzblick** | Native macOS network scanner combining eight discovery protocols | Swift, SwiftUI | [GitHub](https://github.com/nyra-grz/Netzblick) |
 | **MacPhone** | macOS device lab with a CoreBluetooth-to-netsim BLE bridge, built with [@jx-grxf](https://github.com/jx-grxf) | Swift, CoreBluetooth | [GitHub](https://github.com/jx-grxf/MacPhone) |
 | **ClipSound** | Cross-platform soundboard with global shortcuts and up to 500% gain | C#, Swift, Web | [GitHub](https://github.com/nyra-grz/clipsound) |
@@ -49,11 +39,5 @@
 ### About
 
 I am Daniel Özdek, a 17-year-old developer from Austria and a student at HTBLA Kaindorf. Most of my work is native software for Apple platforms, Android, and Windows, alongside Bluetooth LE apps for electric vehicle motor controllers.
-
-| Area | Tools |
-| :--- | :--- |
-| Apple & Mobile | Swift, SwiftUI, AppKit, Kotlin, Jetpack Compose |
-| Systems & Utilities | Rust, Python, C#, Wine on macOS |
-| Hardware | Bluetooth LE, VESC & Fardriver motor controllers |
 
 [oezdek.com](https://oezdek.com) · [virtual.oezdek.com](https://virtual.oezdek.com) · [bettermoodle.oezdek.com](https://bettermoodle.oezdek.com) · [office@oezdek.com](mailto:office@oezdek.com)
