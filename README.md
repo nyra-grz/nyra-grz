@@ -38,6 +38,6 @@
 
 ### About
 
-I am Daniel Özdek, a 17-year-old developer from Austria and a student at HTBLA Kaindorf. Most of my work is native software for Apple platforms, Android, and Windows, alongside Bluetooth LE apps for electric vehicle motor controllers.
+I am Daniel Özdek, a software developer from Austria and student at HTBLA Kaindorf. My main project is [Virtual](https://virtual.oezdek.com/en/), a free open-source launcher with a custom Wine build that runs Windows programs and games directly on macOS. Alongside it, I build native apps for Apple platforms, Android, and Windows, as well as Bluetooth LE apps for electric vehicle motor controllers.
 
-[oezdek.com](https://oezdek.com) · [virtual.oezdek.com](https://virtual.oezdek.com) · [bettermoodle.oezdek.com](https://bettermoodle.oezdek.com) · [office@oezdek.com](mailto:office@oezdek.com)
+[oezdek.com](https://oezdek.com) · [virtual.oezdek.com](https://virtual.oezdek.com/en/) · [bettermoodle.oezdek.com](https://bettermoodle.oezdek.com) · [office@oezdek.com](mailto:office@oezdek.com)
